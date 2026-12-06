@@ -1,0 +1,7 @@
+name = "ev-charge-il-proxy"
+main = "index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+NAP_LOCATIONS_URL = ""
+NAP_TARIFFS_URL = ""
